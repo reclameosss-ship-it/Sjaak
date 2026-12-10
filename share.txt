@@ -1,1 +1,5 @@
-
+version=1.0.0
+min_version=1.0.0
+download_url=https://github.com/reclameosss-ship-it/Sjaak/releases/latest/download/ShareLVX.exe
+config_url=https://raw.githubusercontent.com/reclameosss-ship-it/Sjaak/main/share_config.json
+melding=Eerste release van ShareLVX
